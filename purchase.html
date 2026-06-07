@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="laptop.css">
+</head>
+
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" id="top">
+        <div class="container-fluid">
+            <a class="navbar-brand text-primary" href="TK_index.html">Tech Kim Technology</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="TK_index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#footer">Contact</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Shop
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="laptop.html">Laptop</a></li>
+                            <li><a class="dropdown-item" href="CPU_RAM.html">CPU</a></li>
+                            <li><a class="dropdown-item" href="CPU_RAM.html">RAM</a></li>
+                            <li><a class="dropdown-item" href="accessories.html">Accessories</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!DOCTYPE html>
+    <!-- picture -->
+    <div class="container my-5">
+        <div class="row g-5 bg-white p-4 rounded shadow-sm">
+            <div class="col-md-5 d-flex justify-content-center align-items-center border rounded p-3">
+                <img id="productImg" src="" class="img-fluid" alt="Product Image"
+                    style="max-height: 400px; object-fit: contain;">
+            </div>
+            <!-- social -->
+            <div class="col-md-7">
+                <h2 id="productTitle" class="fw-bold mb-3">Loading Product...</h2>
+
+                <h4 class="text-secondary fs-5 mb-2 fw-semibold">Key Specifications</h4>
+                <div id="productSpecs" class="text-muted mb-4" style="line-height: 1.8;">
+                </div>
+
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <span class="fs-4 fw-bold text-dark">Price:</span>
+                    <span id="productPrice" class="fs-3 fw-extrabold text-primary">$0.00</span>
+                </div>
+
+                <div class="border-top pt-4">
+                    <p class="fw-bold text-success mb-2">Order With</p>
+                    <div class="row g-2">
+                        <div class="col-6 col-sm-3">
+                            <a href="https://t.me/YourTelegramUsername" target="_blank"
+                                class="btn btn-outline-primary w-100 d-flex align-items-center justify-content-center gap-2">
+                                Telegram
+                            </a>
+                        </div>
+                        <div class="col-6 col-sm-3">
+                            <a href="https://m.me/YourFacebookPage" target="_blank"
+                                class="btn btn-outline-info w-100 d-flex align-items-center justify-content-center gap-2">
+                                Messenger
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- inventory -->
+    <script>
+        const productsDatabase = {
+            // --- LAPTOPS ---
+            "lev1": {
+                title: "Lenovo IdeaPad Slim 3i",
+                price: "$590",
+                imgSrc: "laptop/l1.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "lev2": {
+                title: "Lenovo IdeaPad Slim 5",
+                price: "$909",
+                imgSrc: "laptop/l6.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "lev3": {
+                title: "Lenovo LOQ 15",
+                price: "1100$",
+                imgSrc: "laptop/l2.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "lev4": {
+                title: "Lenovo Legion 5",
+                price: "1400$",
+                imgSrc: "laptop/l3.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "lev5": {
+                title: "Lenovo ThinkPad X1 Carbon (Gen 13 Aura Edition)",
+                price: "2200$",
+                imgSrc: "laptop/l4.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "lev6": {
+                title: "Lenovo ThinkPad P14s (Gen 6)",
+                price: "2837$",
+                imgSrc: "laptop/l5.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "asus1": {
+                title: "ASUS Vivobook Go 15",
+                price: "430$",
+                imgSrc: "laptop/a6.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "asus2": {
+                title: "ASUS Vivobook 16",
+                price: "750$",
+                imgSrc: "laptop/a1.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "asus3": {
+                title: "ASUS TUF Gaming A15",
+                price: "1150$",
+                imgSrc: "laptop/a2.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "asus4": {
+                title: "ASUS ROG Zephyrus G14",
+                price: "1600$",
+                imgSrc: "laptop/a3.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "asus5": {
+                title: "ASUS ProArt P16",
+                price: "2300$",
+                imgSrc: "laptop/a4.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "asus6": {
+                title: "ASUS ROG Strix SCAR 18",
+                price: "3699$",
+                imgSrc: "laptop/a5.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "msi1": {
+                title: "MSI Katana 15",
+                price: "1030$",
+                imgSrc: "laptop/m1.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "msi2": {
+                title: "MSI Cyborg 15 AI",
+                price: "1250$",
+                imgSrc: "laptop/m2.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "msi3": {
+                title: "MSI Thin 15",
+                price: "1389$",
+                imgSrc: "laptop/m3.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "msi4": {
+                title: "MSI Crosshair 16 HX",
+                price: "1800$",
+                imgSrc: "laptop/m4.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "msi5": {
+                title: "MSI Stealth 16 AI Studio",
+                price: "2499$",
+                imgSrc: "laptop/m5.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+            "msi6": {
+                title: "MSI Titan 18 HX",
+                price: "3899$",
+                imgSrc: "laptop/m6.png",
+                specs: `• Processor: Intel Core i3<br>• RAM: 8GB<br>• Storage: 512GB SSD`
+            },
+
+            // --- ACCESSORIES ---
+            "fan1": {
+                title: "COOLING FAN",
+                price: "25$",
+                imgSrc: "banner/f1.png",
+                specs: `Fan to cool your laptop`
+            },
+            "fan2": {
+                title: "COOLING FAN",
+                price: "25$",
+                imgSrc: "banner/f2.png",
+                specs: `Fan to cool your laptop`
+            },
+            "fan3": {
+                title: "COOLING FAN",
+                price: "25$",
+                imgSrc: "banner/f3.png",
+                specs: `Fan to cool your laptop`
+            },
+            "fan4": {
+                title: "COOLING FAN",
+                price: "25$",
+                imgSrc: "banner/f4.png",
+                specs: `Fan to cool your laptop`
+            },
+            "fan5": {
+                title: "COOLING FAN",
+                price: "25$",
+                imgSrc: "banner/f5.png",
+                specs: `Fan to cool your laptop`
+            },
+            "fan6": {
+                title: "COOLING FAN",
+                price: "25$",
+                imgSrc: "banner/f6.png",
+                specs: `Fan to cool your laptop`
+            },
+            "mouse1": {
+                title: "MOUSE",
+                price: "10$",
+                imgSrc: "banner/m1.png",
+                specs: `Wireless laptop mouse`
+            },
+            "mouse2": {
+                title: "MOUSE",
+                price: "10$",
+                imgSrc: "banner/m2.png",
+                specs: `Wireless laptop mouse`
+            },
+            "mouse3": {
+                title: "MOUSE",
+                price: "10$",
+                imgSrc: "banner/m3.png",
+                specs: `Wireless laptop mouse`
+            },
+            "mouse4": {
+                title: "MOUSE",
+                price: "10$",
+                imgSrc: "banner/m4.png",
+                specs: `Wireless laptop mouse`
+            },
+            "mouse5": {
+                title: "MOUSE",
+                price: "10$",
+                imgSrc: "banner/m5.png",
+                specs: `Wireless laptop mouse`
+            },
+            "mouse6": {
+                title: "MOUSE",
+                price: "10$",
+                imgSrc: "banner/m6.png",
+                specs: `Wireless laptop mouse`
+            },
+            "key1": {
+                title: "KEYBOARD",
+                price: "56$",
+                imgSrc: "banner/k1.png",
+                specs: `Designed Fun Keyboard`
+            },
+            "key2": {
+                title: "KEYBOARD",
+                price: "56$",
+                imgSrc: "banner/k2.png",
+                specs: `Designed Fun Keyboard`
+            },
+            "key3": {
+                title: "KEYBOARD",
+                price: "56$",
+                imgSrc: "banner/k3.png",
+                specs: `Designed Fun Keyboard`
+            },
+            "key4": {
+                title: "KEYBOARD",
+                price: "56$",
+                imgSrc: "banner/k4.png",
+                specs: `Designed Fun Keyboard`
+            },
+            "key5": {
+                title: "KEYBOARD",
+                price: "56$",
+                imgSrc: "banner/k5.png",
+                specs: `Designed Fun Keyboard`
+            },
+            "key6": {
+                title: "KEYBOARD",
+                price: "56$",
+                imgSrc: "banner/k6.png",
+                specs: `Designed Fun Keyboard`
+            },
+
+            // --- CPU AND RAM ---
+            "cpu1": {
+                title: "CPU",
+                price: "50$",
+                imgSrc: "banner/c1.png",
+                specs: `CPU for your computer`
+            },
+            "cpu2": {
+                title: "CPU",
+                price: "50$",
+                imgSrc: "banner/c2.png",
+                specs: `CPU for your computer`
+            },
+            "cpu3": {
+                title: "CPU",
+                price: "50$",
+                imgSrc: "banner/c3.png",
+                specs: `CPU for your computer`
+            },
+            "cpu4": {
+                title: "CPU",
+                price: "50$",
+                imgSrc: "banner/c4.png",
+                specs: `CPU for your computer`
+            },
+            "cpu5": {
+                title: "CPU",
+                price: "50$",
+                imgSrc: "banner/c5.png",
+                specs: `CPU for your computer`
+            },
+            "cpu6": {
+                title: "CPU",
+                price: "50$",
+                imgSrc: "banner/c6.png",
+                specs: `CPU for your computer`
+            },
+            "ram1": {
+                title: "RAM",
+                price: "60$",
+                imgSrc: "banner/r1.png",
+                specs: `Ram for your computer`
+            },
+            "ram2": {
+                title: "RAM",
+                price: "60$",
+                imgSrc: "banner/r2.png",
+                specs: `Ram for your computer`
+            },
+            "ram3": {
+                title: "RAM",
+                price: "60$",
+                imgSrc: "banner/r3.png",
+                specs: `Ram for your computer`
+            },
+            "ram4": {
+                title: "RAM",
+                price: "60$",
+                imgSrc: "banner/r4.png",
+                specs: `Ram for your computer`
+            },
+            "ram5": {
+                title: "RAM",
+                price: "60$",
+                imgSrc: "banner/r5.png",
+                specs: `Ram for your computer`
+            },
+            "ram6": {
+                title: "RAM",
+                price: "60$",
+                imgSrc: "banner/r6.png",
+                specs: `Ram for your computer`
+            },
+        };
+
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const itemKey = urlParams.get('item');
+
+        if (itemKey && productsDatabase[itemKey]) {
+            const itemData = productsDatabase[itemKey];
+
+            document.getElementById('productTitle').innerText = itemData.title;
+            document.getElementById('productPrice').innerText = itemData.price;
+            document.getElementById('productImg').src = itemData.imgSrc;
+            document.getElementById('productSpecs').innerHTML = itemData.specs;
+        } else {
+            document.getElementById('productTitle').innerText = "Product Not Found";
+            document.getElementById('productSpecs').innerText = "Please return to our primary shop page selection listings.";
+        }
+    </script>
+
+    <!-- footer -->
+    <div class="card text-bg-dark footer" style="width: 100%;" id="footer">
+        <img src="banner/5.png" class="card-img" alt="...">
+        <div class="card-img-overlay">
+            <p class="card-text end">
+                Contact Us
+            </p>
+            <hr>
+            <div class="card-img-overlay">
+                <p class="card-text num">
+                    000 123 456
+                    <br>000 789 123
+                </p>
+            </div>
+        </div>
+        <div class="card-img-overlay">
+            <p class="card-text soc">
+                Our Socials
+            </p>
+            <hr class="line">
+
+            <div class="card-img-overlay">
+                <p class="card-text med">
+                    FB : Tech Kim Technology ( TKT )
+                    <br>YT : TK Tech
+                    <br>IG : Techkim_technology
+                    <br>TT : TK_Tech001
+                </p>
+            </div>
+            <div class="card-img-overlay">
+                <p class="card-text done">
+                    <a href="#top">Website By group 5! Thank you everyone for visiting!</a>
+                </p>
+            </div>
+        </div>
+</body>
+
+</html>

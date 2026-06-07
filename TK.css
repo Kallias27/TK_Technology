@@ -1,0 +1,89 @@
+#carouselExampleAutoplaying img {
+    border-radius: 20px;
+    margin-top: 10px;
+    height: 450px;
+}
+
+#carouselExampleAutoplaying {
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+.card-img {
+    height: 315px;
+}
+
+.card {
+    margin-top: 20px;
+    margin-left: 35px;
+    border: 3px solid #000000 !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+}
+
+.card.text-bg-dark {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.card.text-bg-dark:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.15);
+}
+
+.card.text-bg-dark:active {
+    transform: translateY(10px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+/* footer */
+.card.footer {
+    border: none !important;
+    transform: none !important;
+    box-shadow: none !important;
+    margin-left: 0px;
+}
+
+.card.footer img {
+    height: 450px;
+    background-color: white;
+}
+.card-text.end{
+    font-size: 25px;
+    margin-left: 0%;
+    margin-right: 0%;
+    margin-top: 230px;
+    line-height: 1.1;
+}
+hr{
+    width: 300px;
+    height: 300px;
+    opacity: 3;
+    margin-top: -10px;
+}
+.card-text.num{
+    margin-top: 275px;
+}
+.card-text.soc{
+    font-size: 25px;
+    margin-left: 350px;
+    margin-top: 220px;
+}
+.line{
+    width: 300px;
+    height: 300px;
+    opacity: 3;
+    margin-top: -10px;
+    margin-left: 350px !important;
+}
+.card-text.med{
+    margin-left: 350px;
+    margin-top: 275px;
+    line-height: 1.5;
+}
+.card-text.done{
+    margin-top: 395px;
+    margin-left: 72%;
+}
+.card-text.done a{
+    color: white;
+}

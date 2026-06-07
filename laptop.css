@@ -1,0 +1,137 @@
+.icon-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 30px;
+    align-items: center;
+    margin-top: 15px;
+    padding-left: 33%;
+}
+
+a.icon img {
+    filter: grayscale(50%);
+    width: 110px;
+    border-radius: 10px;
+    margin: 0px
+}
+
+a.icon img:hover {
+    filter: grayscale(0%);
+}
+
+a.icon1 img {
+    filter: grayscale(50%);
+    width: 175px;
+    border-radius: 10px;
+    margin: 0px
+}
+
+a.icon1 img:hover {
+    filter: grayscale(0%);
+}
+
+a.icon2 img {
+    filter: grayscale(50%);
+    width: 160px;
+    border-radius: 10px;
+    margin: 0px
+}
+
+a.icon2 img:hover {
+    filter: grayscale(0%);
+}
+
+.lev {
+    font-size: 50px;
+    margin-left: 25px;
+    margin-top: 10px;
+}
+
+.card {
+    margin: 5px;
+    overflow: hidden !important;
+    margin-bottom: 25px;
+    height: 375px;
+}
+
+/* extra */
+.icon-row-cpu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 30px;
+    align-items: center;
+    margin-top: 15px;
+    padding-left: 40%;
+}
+.icon-row-acc {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 30px;
+    align-items: center;
+    margin-top: 15px;
+    padding-left: 35%;
+}
+/* footer */
+.card.footer {
+    border: none !important;
+    transform: none !important;
+    box-shadow: none !important;
+    margin-left: 0px;
+    margin: 0px;
+    height: 450px;
+}
+
+.card.footer img {
+    height: 450px;
+    background-color: white;
+}
+
+.card-text.end {
+    font-size: 25px;
+    margin-left: 0%;
+    margin-right: 0%;
+    margin-top: 230px;
+    line-height: 1.1;
+}
+
+hr {
+    width: 300px;
+    height: 300px;
+    opacity: 3;
+    margin-top: -10px;
+}
+
+.card-text.num {
+    margin-top: 275px;
+}
+
+.card-text.soc {
+    font-size: 25px;
+    margin-left: 350px;
+    margin-top: 220px;
+}
+
+.line {
+    width: 300px;
+    height: 300px;
+    opacity: 3;
+    margin-top: -10px;
+    margin-left: 350px !important;
+}
+
+.card-text.med {
+    margin-left: 350px;
+    margin-top: 275px;
+    line-height: 1.5;
+}
+
+.card-text.done {
+    margin-top: 395px;
+    margin-left: 72%;
+}
+
+.card-text.done a {
+    color: white;
+}
